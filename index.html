@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blast Off Gateway — One API for Every AI Model</title>
+  <meta name="description" content="Blast Off Gateway is the high-performance AI gateway for routing, failover, caching, and observability across 100+ frontier models through one OpenAI-compatible API." />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('blast-off-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/hero.css" />
+</head>
+<body>
+  <a class="bo-skip-link" href="#main">Skip to content</a>
+
+  <header class="bo-nav" aria-label="Site header">
+    <div class="bo-container bo-nav__inner">
+      <a class="bo-brand" href="#" aria-label="Blast Off Gateway — home">
+        <span class="bo-brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" role="img" aria-hidden="true">
+            <path d="M12 2.8c2.5 2 4 5.6 4 9.2l-4 4-4-4c0-3.6 1.5-7.2 4-9.2Z" fill="currentColor" opacity=".96"/>
+            <path d="M8.2 13.4 5.5 17c1.9.3 3.4 1 4.6 2.1M15.8 13.4 18.5 17c-1.9.3-3.4 1-4.6 2.1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            <path d="M10.6 17.8c.4 1.5.8 2.5 1.4 3.4.6-.9 1-1.9 1.4-3.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            <circle cx="12" cy="9.5" r="1.7" fill="#fff" opacity=".95"/>
+          </svg>
+        </span>
+        <span class="bo-brand__text">Blast&nbsp;Off <span>Gateway</span></span>
+      </a>
+
+      <nav class="bo-nav__links" aria-label="Primary">
+        <a href="#models">Models</a>
+        <a href="#routing">Routing</a>
+        <a href="#observability">Observability</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#docs">Docs</a>
+      </nav>
+
+      <div class="bo-nav__actions">
+        <span class="bo-status"><span class="bo-status__dot" aria-hidden="true"></span>All systems operational</span>
+
+        <button class="bo-theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch to light theme">
+          <span class="bo-theme-toggle__icon bo-theme-toggle__icon--sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </span>
+          <span class="bo-theme-toggle__icon bo-theme-toggle__icon--moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M20.2 14.8A8.5 8.5 0 0 1 9.2 3.8a8.5 8.5 0 1 0 11 11Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </span>
+        </button>
+
+        <a class="bo-nav__signin" href="#signin">Sign in</a>
+        <a class="bo-button bo-button--primary bo-button--small" href="#get-started">
+          Get API key
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="bo-hero" aria-labelledby="hero-title">
+      <div class="bo-hero__bg" aria-hidden="true">
+        <span class="bo-hero__glow bo-hero__glow--one"></span>
+        <span class="bo-hero__glow bo-hero__glow--two"></span>
+        <span class="bo-hero__glow bo-hero__glow--three"></span>
+        <span class="bo-hero__stars bo-hero__stars--one"></span>
+        <span class="bo-hero__stars bo-hero__stars--two"></span>
+        <span class="bo-hero__gridlines"></span>
+        <svg class="bo-hero__orbit" viewBox="0 0 900 900" fill="none" aria-hidden="true">
+          <circle cx="450" cy="450" r="300"/>
+          <circle cx="450" cy="450" r="390"/>
+          <circle cx="450" cy="450" r="210"/>
+        </svg>
+      </div>
+
+      <div class="bo-container bo-hero__inner">
+        <div class="bo-hero__copy">
+          <a class="bo-eyebrow" href="#routing">
+            <span class="bo-eyebrow__badge">New</span>
+            <span>Smart routing with automatic failover is live</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+
+          <h1 id="hero-title">
+            Every AI model.
+            <span class="bo-gradient-text">One API.</span>
+            <span class="bo-hero__title-accent">Zero gravity.</span>
+          </h1>
+
+          <p class="bo-hero__lead">
+            Blast Off Gateway routes every request across OpenAI, Anthropic,
+            Google, Meta, and 100+ models through a single OpenAI-compatible
+            endpoint — with intelligent routing, instant failover, semantic
+            caching, and real-time observability built in.
+          </p>
+
+          <div class="bo-hero__ctas">
+            <a class="bo-button bo-button--primary bo-button--large" href="#get-started">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.8c2.5 2 4 5.6 4 9.2l-4 4-4-4c0-3.6 1.5-7.2 4-9.2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.5 16.5c.8 1.4 1.7 2.4 2.5 3 .8-.6 1.7-1.6 2.5-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              Start building free
+            </a>
+            <a class="bo-button bo-button--secondary bo-button--large" href="#docs">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m8 8-4.5 4L8 16M16 8l4.5 4L16 16M13.5 5l-3 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              View live docs
+            </a>
+          </div>
+
+          <p class="bo-hero__microtrust">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            1M free tokens
+            <span aria-hidden="true">·</span> No credit card
+            <span aria-hidden="true">·</span> Deploy in minutes
+          </p>
+
+          <dl class="bo-stats" aria-label="Gateway performance highlights">
+            <div>
+              <dt><span data-count="99.99" data-decimals="2">99.99</span>%</dt>
+              <dd>Uptime SLA</dd>
+            </div>
+            <div>
+              <dt>&lt;<span data-count="85">85</span>ms</dt>
+              <dd>Median added latency</dd>
+            </div>
+            <div>
+              <dt><span data-count="100">100</span>+</dt>
+              <dd>Models, one endpoint</dd>
+            </div>
+            <div>
+              <dt><span data-count="40">40</span>B+</dt>
+              <dd>Tokens routed / mo</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="bo-hero__visual" aria-label="Blast Off Gateway console preview">
+          <div class="bo-console-card">
+            <div class="bo-console-card__header">
+              <span class="bo-window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <div class="bo-code-tabs" role="tablist" aria-label="Code samples">
+                <button type="button" role="tab" aria-selected="true" data-code-tab="curl" id="tab-curl">cURL</button>
+                <button type="button" role="tab" aria-selected="false" data-code-tab="javascript" id="tab-javascript">JavaScript</button>
+                <button type="button" role="tab" aria-selected="false" data-code-tab="python" id="tab-python">Python</button>
+              </div>
+              <span class="bo-console-card__live"><span aria-hidden="true"></span>Live</span>
+            </div>
+
+            <div class="bo-console-card__modelbar">
+              <span class="bo-modelbar__label">Route</span>
+              <button type="button" class="bo-model-chip is-active" data-model="auto" aria-pressed="true">auto / best</button>
+              <button type="button" class="bo-model-chip" data-model="claude-sonnet" aria-pressed="false">claude-sonnet</button>
+              <button type="button" class="bo-model-chip" data-model="gpt-5" aria-pressed="false">gpt-5</button>
+              <button type="button" class="bo-model-chip" data-model="gemini" aria-pressed="false">gemini</button>
+            </div>
+
+            <pre class="bo-code" tabindex="0" aria-label="Example API request"><code id="codeBlock"></code></pre>
+
+            <div class="bo-console-card__footer">
+              <button type="button" class="bo-copy-button" id="copyButton">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <span id="copyLabel">Copy request</span>
+              </button>
+              <span class="bo-console-card__latency"><span aria-hidden="true"></span><span id="latencyValue">38ms</span> p50 · cache hit</span>
+            </div>
+          </div>
+
+          <article class="bo-float-card bo-float-card--routing" aria-label="Smart routing status">
+            <div class="bo-float-card__icon bo-float-card__icon--violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h9a4 4 0 0 1 4 4v1M20 17h-9a4 4 0 0 1-4-4v-1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M17 8.5 20.5 12 17 15.5M7 8.5 3.5 12 7 15.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <p class="bo-float-card__title">Smart routing</p>
+              <p class="bo-float-card__text">Auto-failover armed <strong>· 12ms</strong></p>
+            </div>
+            <span class="bo-float-card__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </article>
+
+          <article class="bo-float-card bo-float-card--cost" aria-label="Cost optimisation status">
+            <div class="bo-float-card__icon bo-float-card__icon--green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 19V9M10 19V5M16 19v-8M22 19H2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <p class="bo-float-card__title">−32% token spend</p>
+              <p class="bo-float-card__text">Semantic cache · trailing 7 days</p>
+            </div>
+            <svg class="bo-sparkline" viewBox="0 0 72 28" fill="none" aria-hidden="true"><path d="M3 22 14 17l9 4 10-9 9 6 10-11 8 5 9-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </article>
+
+          <span class="bo-provider-chip bo-provider-chip--one" aria-hidden="true">OpenAI</span>
+          <span class="bo-provider-chip bo-provider-chip--two" aria-hidden="true">Anthropic</span>
+          <span class="bo-provider-chip bo-provider-chip--three" aria-hidden="true">Google</span>
+          <span class="bo-provider-chip bo-provider-chip--four" aria-hidden="true">Meta</span>
+        </div>
+      </div>
+
+      <div class="bo-container bo-provider-strip">
+        <p>One endpoint for every frontier provider</p>
+        <ul aria-label="Supported model providers">
+          <li>OpenAI</li>
+          <li>Anthropic</li>
+          <li>Google</li>
+          <li>Meta</li>
+          <li>Mistral</li>
+          <li>xAI</li>
+          <li>DeepSeek</li>
+          <li>Cohere</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/hero.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Models — Blast Off Gateway</title>
+  <meta name="description" content="Explore 100+ AI models from OpenAI, Anthropic, Google, Meta, Mistral, xAI, DeepSeek, and more — all accessible through one OpenAI-compatible API." />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('blast-off-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/hero.css" />
+  <link rel="stylesheet" href="assets/css/models.css" />
+</head>
+<body>
+  <a class="bo-skip-link" href="#main">Skip to content</a>
+
+  <header class="bo-nav" aria-label="Site header">
+    <div class="bo-container bo-nav__inner">
+      <a class="bo-brand" href="index.html" aria-label="Blast Off Gateway — home">
+        <span class="bo-brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" role="img" aria-hidden="true">
+            <path d="M12 2.8c2.5 2 4 5.6 4 9.2l-4 4-4-4c0-3.6 1.5-7.2 4-9.2Z" fill="currentColor" opacity=".96"/>
+            <path d="M8.2 13.4 5.5 17c1.9.3 3.4 1 4.6 2.1M15.8 13.4 18.5 17c-1.9.3-3.4 1-4.6 2.1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            <path d="M10.6 17.8c.4 1.5.8 2.5 1.4 3.4.6-.9 1-1.9 1.4-3.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            <circle cx="12" cy="9.5" r="1.7" fill="#fff" opacity=".95"/>
+          </svg>
+        </span>
+        <span class="bo-brand__text">Blast&nbsp;Off <span>Gateway</span></span>
+      </a>
+
+      <nav class="bo-nav__links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="#models" aria-current="page">Models</a>
+        <a href="#routing">Routing</a>
+        <a href="#observability">Observability</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#docs">Docs</a>
+      </nav>
+
+      <div class="bo-nav__actions">
+        <span class="bo-status"><span class="bo-status__dot" aria-hidden="true"></span>All systems operational</span>
+
+        <button class="bo-theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch to light theme">
+          <span class="bo-theme-toggle__icon bo-theme-toggle__icon--sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </span>
+          <span class="bo-theme-toggle__icon bo-theme-toggle__icon--moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M20.2 14.8A8.5 8.5 0 0 1 9.2 3.8a8.5 8.5 0 1 0 11 11Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </span>
+        </button>
+
+        <a class="bo-nav__signin" href="#signin">Sign in</a>
+        <a class="bo-button bo-button--primary bo-button--small" href="#get-started">
+          Get API key
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="bo-page-hero" aria-labelledby="page-title">
+      <div class="bo-page-hero__bg" aria-hidden="true">
+        <span class="bo-page-hero__glow"></span>
+        <svg class="bo-page-hero__grid" viewBox="0 0 1200 600" fill="none" aria-hidden="true">
+          <defs>
+            <pattern id="grid-pattern" width="48" height="48" patternUnits="userSpaceOnUse">
+              <path d="M48 0H0V48" stroke="var(--border)" stroke-width="1" opacity="0.5"/>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#grid-pattern)"/>
+        </svg>
+      </div>
+
+      <div class="bo-container bo-page-hero__inner">
+        <nav class="bo-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span aria-current="page">Models</span>
+        </nav>
+
+        <h1 id="page-title">Model Catalog</h1>
+        <p class="bo-page-hero__lead">
+          One endpoint. 100+ frontier models. Pick the right model for every task — or let smart routing choose automatically.
+        </p>
+
+        <div class="bo-model-search" role="search" aria-label="Filter models">
+          <svg class="bo-model-search__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <input type="search" class="bo-model-search__input" id="modelSearch" placeholder="Search models… (e.g. \"gpt\", \"claude\", \"reasoning\")" aria-label="Search models" autocomplete="off" spellcheck="false" />
+          <button type="button" class="bo-model-search__clear" id="modelSearchClear" aria-label="Clear search" hidden>
+            <svg viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+
+        <div class="bo-model-filters" role="group" aria-label="Filter by provider and capability">
+          <div class="bo-filter-group">
+            <span class="bo-filter-group__label">Provider</span>
+            <div class="bo-filter-chips" data-filter="provider" role="radiogroup" aria-label="Provider filter">
+              <button type="button" class="bo-filter-chip is-active" data-value="all" aria-pressed="true">All</button>
+              <button type="button" class="bo-filter-chip" data-value="openai" aria-pressed="false">OpenAI</button>
+              <button type="button" class="bo-filter-chip" data-value="anthropic" aria-pressed="false">Anthropic</button>
+              <button type="button" class="bo-filter-chip" data-value="google" aria-pressed="false">Google</button>
+              <button type="button" class="bo-filter-chip" data-value="meta" aria-pressed="false">Meta</button>
+              <button type="button" class="bo-filter-chip" data-value="mistral" aria-pressed="false">Mistral</button>
+              <button type="button" class="bo-filter-chip" data-value="xai" aria-pressed="false">xAI</button>
+              <button type="button" class="bo-filter-chip" data-value="deepseek" aria-pressed="false">DeepSeek</button>
+              <button type="button" class="bo-filter-chip" data-value="cohere" aria-pressed="false">Cohere</button>
+            </div>
+          </div>
+
+          <div class="bo-filter-group">
+            <span class="bo-filter-group__label">Capability</span>
+            <div class="bo-filter-chips" data-filter="capability" role="radiogroup" aria-label="Capability filter">
+              <button type="button" class="bo-filter-chip is-active" data-value="all" aria-pressed="true">All</button>
+              <button type="button" class="bo-filter-chip" data-value="reasoning" aria-pressed="false">Reasoning</button>
+              <button type="button" class="bo-filter-chip" data-value="coding" aria-pressed="false">Coding</button>
+              <button type="button" class="bo-filter-chip" data-value="multimodal" aria-pressed="false">Multimodal</button>
+              <button type="button" class="bo-filter-chip" data-value="fast" aria-pressed="false">Fast / Cheap</button>
+              <button type="button" class="bo-filter-chip" data-value="long-context" aria-pressed="false">Long Context</button>
+            </div>
+          </div>
+
+          <div class="bo-filter-group">
+            <span class="bo-filter-group__label">Sort</span>
+            <select class="bo-filter-select" id="modelSort" aria-label="Sort models">
+              <option value="popular">Most popular</option>
+              <option value="latency">Lowest latency</option>
+              <option value="cost">Lowest cost</option>
+              <option value="context">Largest context</option>
+              <option value="newest">Newest first</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="models" class="bo-models" aria-labelledby="models-heading">
+      <h2 id="models-heading" class="bo-visually-hidden">Available models</h2>
+
+      <div class="bo-container">
+        <div class="bo-models__grid" id="modelsGrid" role="list" aria-label="Model cards">
+        </div>
+
+        <p class="bo-models__empty" id="modelsEmpty" hidden>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          No models match your filters. Try broadening your search.
+        </p>
+
+        <div class="bo-models__pagination" id="modelsPagination" role="navigation" aria-label="Model pagination" hidden>
+          <button type="button" class="bo-pagination__btn" id="prevPage" aria-label="Previous page" disabled>
+            <svg viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="bo-pagination__pages" id="paginationPages"></div>
+          <button type="button" class="bo-pagination__btn" id="nextPage" aria-label="Next page">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="bo-model-cta" aria-labelledby="cta-heading">
+      <div class="bo-container">
+        <div class="bo-model-cta__card">
+          <div class="bo-model-cta__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2.8c2.5 2 4 5.6 4 9.2l-4 4-4-4c0-3.6 1.5-7.2 4-9.2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.5 16.5c.8 1.4 1.7 2.4 2.5 3 .8-.6 1.7-1.6 2.5-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h2 id="cta-heading">Ready to launch?</h2>
+          <p>Get your API key and start routing requests to the best model for every task in under 5 minutes.</p>
+          <div class="bo-model-cta__actions">
+            <a class="bo-button bo-button--primary bo-button--large" href="#get-started">
+              Start building free
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="bo-button bo-button--secondary bo-button--large" href="#docs">
+              View API reference
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m8 8-4.5 4L8 16M16 8l4.5 4L16 16M13.5 5l-3 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bo-footer" aria-labelledby="footer-heading">
+    <h2 id="footer-heading" class="bo-visually-hidden">Footer</h2>
+    <div class="bo-container">
+      <p class="bo-footer__copyright">© 2025 Blast Off Gateway. Built for developers who want to go fast.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/hero.js" defer></script>
+  <script src="assets/js/models.js" defer></script>
+</body>
+</html>
